@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="bpaas-design-system" content="editorial-apple">
+<meta name="bpaas-design-theme" content="kr-ivory-ink">
+<title>이대 유흥 초보 안내 - 첫 걸음을 위한 실전 정보</title>
+<meta name="description" content="이대역 유흥 문화의 실질적인 정보를 모았습니다. 막연한 호기심에서 실제 첫 방문까지, 꼭 알아야 할 세부 사항과 지역적 특성을 솔직하게 정리했습니다.">
+<meta name="keywords" content="이대 유흥, 이대역 유흥, 초보 유흥, 유흥 정보, 이대 문화, 초보 이용, 지역 정보, 이대 특성">
+<link rel="canonical" href="https://idae-nightlife-note.best-samseong-hotplace.xyz/information">
+<meta property="og:title" content="이대 유흥 초보 안내 - 첫 걸음을 위한 실전 정보">
+<meta property="og:description" content="막연한 호기심에서 실제 첫 방문까지. 꼭 알아야 할 세부 사항과 지역적 특성을 솔직하게 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://idae-nightlife-note.best-samseong-hotplace.xyz/information">
+<meta property="og:image" content="https://idae-nightlife-note.best-samseong-hotplace.xyz/images/og-information.jpg">
+<meta property="og:site_name" content="이대 유흥 초보 안내">
+<style>
+/* === Design Tokens & Reset === */
+:root {
+  --color-bg: #F5F0EB;
+  --color-surface: #FFFFFF;
+  --color-text: #1A1A1A;
+  --color-text-muted: #666666;
+  --color-accent: #8B6F4E;
+  --color-accent-light: #C4A77D;
+  --color-border: #E0D5C7;
+  --color-tag-bg: #F0EDE8;
+  --color-highlight: #FFF7EC;
+  --font-serif: 'Noto Serif KR', serif;
+  --font-sans: 'Noto Sans KR', sans-serif;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+/* === Typography Hierarchy === */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--color-text);
+}
+h1 {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  margin-bottom: var(--space-lg);
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-sm);
+  border-bottom: 2px solid var(--color-border);
+}
+h3 {
+  font-size: clamp(1.15rem, 2.5vw, 1.4rem);
+  margin-bottom: var(--space-md);
+}
+p {
+  margin-bottom: var(--space-md);
+  color: var(--color-text);
+}
+.drop-cap::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.5em;
+  float: left;
+  line-height: 0.8;
+  padding-right: 0.1em;
+  color: var(--color-accent);
+}
+/* === Geometric Decorative Elements === */
+.deco-line {
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-accent-light) 0%, transparent 100%);
+  margin: var(--space-xl) 0;
+  border-radius: var(--radius-sm);
+}
+.deco-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 var(--space-sm);
+  vertical-align: middle;
+}
+/* === Layout Components === */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+/* === Navigation === */
+.nav-present {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 72px;
+  background: rgba(245, 240, 235, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-xl);
+}
+.nav-brand {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+.nav-links {
+  display: flex;
+  gap: var(--space-lg);
+  list-style: none;
+}
+.nav-links a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color var(--transition);
+}
+.nav-links a:hover, .nav-links a.active {
+  color: var(--color-accent);
+}
+.hamburger-menu {
+  display: none;
+  background: none;
+  border: none;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  position: relative;
+}
+.hamburger-menu::before, .hamburger-menu::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-text);
+  transition: var(--transition);
+}
+.hamburger-menu::before { top: 6px; }
+.hamburger-menu::after { bottom: 6px; }
+/* === Responsive Layout === */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .hamburger-menu { display: block; }
+  .container { padding: 0 var(--space-md); }
+  .nav-present { padding: 0 var(--space-md); }
+}
+/* === Page Structure === */
+.page-header {
+  padding-top: calc(72px + var(--space-3xl));
+  padding-bottom: var(--space-2xl);
+  text-align: center;
+  background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-surface) 100%);
+}
+.page-meta {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.content-section {
+  margin-bottom: var(--space-3xl);
+}
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  margin-bottom: var(--space-lg);
+  transition: box-shadow var(--transition), transform var(--transition);
+}
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+.tag {
+  display: inline-block;
+  background: var(--color-tag-bg);
+  color: var(--color-text-muted);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-right: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+.list-container {
+  margin-bottom: var(--space-xl);
+}
+.list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+.list-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.list-number {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  background: var(--color-accent);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.list-content h3 {
+  margin-bottom: var(--space-xs);
+}
+.list-content p {
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+}
+.local-signal {
+  background: var(--color-highlight);
+  border-left: 4px solid var(--color-accent);
+  padding: var(--space-lg);
+  margin: var(--space-xl) 0;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+.local-signal h3 {
+  color: var(--color-accent);
+  margin-bottom: var(--space-sm);
+}
+.faq-item {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-md);
+  border: 1px solid var(--color-border);
+}
+.faq-question {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+.faq-answer {
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+.page-footer {
+  background: var(--color-text);
+  color: var(--color-bg);
+  padding: var(--space-2xl) 0;
+  text-align: center;
+  margin-top: var(--space-3xl);
+}
+.footer-note {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  margin-top: var(--space-md);
+}
+/* === Utility Classes === */
+.text-accent { color: var(--color-accent); }
+.mt-1 { margin-top: var(--space-md); }
+.mt-2 { margin-top: var(--space-xl); }
+.mb-2 { margin-bottom: var(--space-xl); }
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="nav-present">
+  <a href="/" class="nav-brand">이대 유흥 안내</a>
+  <ul class="nav-links">
+    <li><a href="/">홈</a></li>
+    <li><a href="/guide" class="active">초보 가이드</a></li>
+    <li><a href="/information">정보</a></li>
+    <li><a href="/map">지도</a></li>
+  </ul>
+  <button class="hamburger-menu" aria-label="메뉴 열기"></button>
+</nav>
+
+<!-- Header -->
+<header class="page-header container">
+  <p class="page-meta">이대 지역 · 유흥 문화</p>
+  <h1>솔직하게,<br>알아두면 좋은 이야기</h1>
+  <p>막연한 호기심을 실제 정보로 바꾸는 시간. 이대 유흥에 관해 처음 접하는 분들이 실제로 마주하게 될 세부 사항들을 정리했습니다.</p>
+  <div class="deco-line"></div>
+</header>
+
+<!-- Main Content -->
+<main class="container">
+  <section class="content-section">
+    <h2>기본 전제, 그리고 현실</h2>
+    <div class="card">
+      <p class="drop-cap">首先要明白的是，这里的“娱乐”并不单一。就像咖啡馆有不同的主题和氛围一样，这个地区的场所也有各种各样的面貌。很多人抱有“所有地方都一样”的误解，但实际上，每个地方的客人构成、定价标准、待客方式，甚至背景音乐的品味都相差甚远。</p>
+      <p>初次接触时，最容易犯的错误就是只凭价格或外观做决定。价格高不一定意味着体验好，装修豪华也不代表氛围一定适合你。关键在于<strong>“这个地方的目标客户是不是和我期待的一样”</strong>。</p>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <h2>你需要了解的三个关键维度</h2>
+    <div class="list-container">
+      <div class="list-item">
+        <div class="list-number">1</div>
+        <div class="list-content">
+          <h3>场所类型：酒吧、俱乐部、酒馆、夜总会</h3>
+          <p>虽然都提供酒水和娱乐，但每种类型的“主旋律”不同。酒吧可能更适合聊天，俱乐部是跳舞的地方，酒馆氛围轻松，夜总会则更接近传统意义上的“夜生活场所”。了解这些区别，才能找到符合自己今天心情的地方。</p>
+        </div>
+      </div>
+      <div class="list-item">
+        <div class="list-number">2</div>
+        <div class="list-content">
+          <h3>价格构成：时薪制、包间费、最低消费</h3>
+          <p>这里的计价方式可能和其他地方不同。有些按小时计费，有些有包间最低消费，有些则包含固定套餐。进店前一定要问清楚<strong>“具体如何计费”</strong>和<strong>“包含哪些服务”</strong>。含糊不清的定价往往是后续不愉快的开端。</p>
+        </div>
+      </div>
+      <div class="list-item">
+        <div class="list-number">3</div>
+        <div class="list-content">
+          <h3>时间节奏：最佳到达时间与氛围变化</h3>
+          <p>晚上9点到11点通常是氛围开始升温的时间段。太早去可能还没什么人，显得冷清；太晚去（午夜后）则可能已经过了最热闹的时段，或者更适合深夜续摊。了解目的地的高峰时间，可以让你的第一次体验更顺畅。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="local-signal">
+    <h3>🔍 이대역 근처의 특이점</h3>
+    <p>이대역은 2번 출구 쪽으로 나가면 유흥 시설이 비교적 밀집해 있습니다. 하지만 몇몇 골목은 지도 앱에서도 잘 나타나지 않거나, 간판이 작아서 찾기 어려울 수 있어요. <strong>목적지가 확실하지 않다면, “이대역 2번 출구 유흥가”라는 큰 틀로 검색하는 것이 첫 단계에서는 도움이 됩니다.</strong></p>
+  </div>
+
+  <section class="content-section">
+    <h2>자주 묻는 질문들</h2>
+    <div class="faq-item">
+      <div class="faq-question"><span class="deco-dot"></span>혼자가도 괜찮나요?</div>
+      <div class="faq-answer">네, 가능합니다. 하지만 첫 방문이라면 혼자보다는 아는 사람이나, 혹은 비슷한 목적을 가진 동행자가 있다면 훨씬 덜 부담스럽습니다. 특히 룸 형태의 장소는 혼자 이용하기엔 지나치게 비쌀 수 있으니, 카운터나 홀 중심의 장소를 선택하는 것이 현명합니다.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span class="deco-dot"></span>평일과 주말의 차이가 크나요?</div>
+      <div class="faq-answer">네, 꽤 큽니다. 주말은 사람이 많고 시끌벅적한 반면, 평일(특히 화~목요일)은 상대적으로 여유로운 편입니다. 처음에는 평일 저녁을 추천합니다. 복잡하지 않아서 주변을 둘러보거나, 스태프에게 설명을 부탁하기도 더 용이하거든요.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question"><span class="deco-dot"></span>어떤 복장이 적절한가요?</div>
+      <div class="faq-answer">대부분의 장소는 캐주얼한 복장도 가능합니다. 다만, 지나치게 캐주얼한(예: 슬리퍼, 반바지) 차림은 일부 고급 업소에서 제한될 수 있습니다. “기본적인 단정함”만 갖추면 됩니다. 사실, 그 장소의 규모와 분위기를 고려할 때, 과도하게 차려입는 것보다 편안하면서도 깔끔한 차림이 오히려 자연스럽습니다.</div>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <h2>마지막으로, 현실적인 기대치</h2>
+    <div class="card">
+      <p>기대감을 너무 높이거나, 반대로 지나치게 부정적으로 생각하지 마세요. 이곳 역시 하나의 “문화”일 뿐입니다. 좋은 점과 그렇지 않은 점이 공존하며, 사람에 따라 평가가 완전히 다를 수 있습니다.</p>
+      <p>이 가이드가 제공하는 정보는 <strong>“첫 걸음을 좀 더 안전하고, 만족스럽게 딛을 수 있도록 돕는 실마리”</strong>일 뿐입니다. 최종적인 판단은 항상 본인의 감각과 현장의 분위기에 따르는 것이 가장 정확합니다.</p>
+      <div class="deco-line"></div>
+      <p class="text-accent mt-1" style="text-align: center;">가장 중요한 것은, 당신이 편안하고 즐거운 시간을 보내는 것입니다.</p>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="page-footer">
+  <div class="container">
+    <p>이대 유흥 초보 안내</p>
+    <p class="footer-note">© 2024. 제공된 정보는 일반적인 참고용이며, 실제 상황과 다를 수 있습니다. 모든 이용은 본인의 책임 하에 이루어져야 합니다.</p>
+  </div>
+</footer>
+
+</body>
+</html>
